@@ -34,3 +34,16 @@ brew install strategicprojects/tap/datasus
 Builds from source on macOS and Linux (Rust is installed as a build
 dependency). The formula's canonical source lives in the main repo at
 [`packaging/homebrew/datasus.rb`](https://github.com/StrategicProjects/datasus-rs/blob/main/packaging/homebrew/datasus.rb).
+
+## milkflow
+
+[milkflow](https://strategicprojects.github.io/milkflow/) — flow maps
+that read like a metro map (SVG, HTML, TikZ, GeoJSON).
+
+```sh
+brew install strategicprojects/tap/milkflow
+```
+
+Builds from source on macOS and Linux (Rust is installed as a build
+dependency). The formula's canonical source lives in the main repo at
+[`packaging/homebrew/milkflow.rb`](https://github.com/StrategicProjects/milkflow/blob/main/packaging/homebrew/milkflow.rb).
