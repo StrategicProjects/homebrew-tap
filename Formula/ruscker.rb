@@ -18,11 +18,11 @@ class Ruscker < Formula
   desc "Lightweight Rust proxy for containerized apps (Shiny/Streamlit/Dash) and APIs"
   homepage "https://strategicprojects.github.io/ruscker/"
   license "Apache-2.0"
-  version "0.2.63"
+  version "0.2.64"
 
   on_macos do
     url "https://github.com/StrategicProjects/ruscker/archive/refs/tags/v#{version}.tar.gz"
-    sha256 "6a6d1f1ba505df4d7c06350ec7427cfa96b40780fb5340f7822b8078653fa009"
+    sha256 "678ec193fca4a777ccffc561698a247daf0ceee7b9a44eaa378ceba9bc97b9a7"
     depends_on "rust" => :build
 
     def install
@@ -33,11 +33,11 @@ class Ruscker < Formula
   on_linux do
     on_arm do
       url "https://github.com/StrategicProjects/ruscker/releases/download/v#{version}/ruscker-#{version}-linux-arm64.tar.gz"
-      sha256 "26f7693358feb87a64e997341563a451d9257c92b3aca751ed158014f8623bb5"
+      sha256 "d790e1a7932a851d29d949e00f694aae763bb24948a8bc2643333066d112aa34"
     end
     on_intel do
       url "https://github.com/StrategicProjects/ruscker/releases/download/v#{version}/ruscker-#{version}-linux-amd64.tar.gz"
-      sha256 "3d0df4ead7f7d61bafb7aaabbdb1595b286aeb1f64610e86548b0ffebca05069"
+      sha256 "ff55d510686b3cae7c99fb95fca6275f26cca107b707141b2ea2c30a099d2e17"
     end
 
     def install
